@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+quotation_history.db
+quotation_history.db-*
+
+uploads/*
+!uploads/.gitkeep
+quotations/*
+!quotations/.gitkeep

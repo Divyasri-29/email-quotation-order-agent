@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+python-docx
+PyPDF2
+PyMuPDF
+pillow
+openai>=1.30.0
+python-dotenv
+httpx
+msal
+requests
+reportlab

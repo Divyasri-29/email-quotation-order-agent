@@ -1,0 +1,43 @@
+{
+  "customers": [
+    {
+      "customer_id": "C1001",
+      "name": "Customer Name",
+      "status": "ACTIVE",
+      "credit_limit": 100000
+    },
+    {
+      "customer_id": "C1002",
+      "name": "ABC Technologies",
+      "status": "ACTIVE",
+      "credit_limit": 500000
+    }
+  ],
+
+  "products": [
+    {
+      "material_id": "MAT100",
+      "description": "HVAC system inspection",
+      "price": 150,
+      "stock": 500
+    },
+    {
+      "material_id": "MAT101",
+      "description": "Replacement air filters",
+      "price": 25,
+      "stock": 500
+    },
+    {
+      "material_id": "MAT102",
+      "description": "Duct cleaning service (per vent)",
+      "price": 75,
+      "stock": 500
+    },
+    {
+      "material_id": "MAT103",
+      "description": "Thermostat installation",
+      "price": 120,
+      "stock": 500
+    }
+  ]
+}
