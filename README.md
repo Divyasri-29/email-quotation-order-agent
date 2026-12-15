@@ -468,6 +468,8 @@ Keep credentials in `.env` or a secrets manager and do not commit them. TLS cert
 
 To keep using the local mock data, set `SAP_B1_MODE=mock` or leave the setting unset. Live SAP requests fail explicitly if credentials are incomplete or the Service Layer returns an error; they do not fall back to mock data.
 
+For the complete remote-server deployment and SAP/email end-to-end test procedure, see [SAP_B1_SERVER_TEST_RUNBOOK.md](./SAP_B1_SERVER_TEST_RUNBOOK.md).
+
 ## Step 1
 
 Clone the repository
